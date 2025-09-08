@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|d:\\meus prog no visual\\git segunda\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\listarlivros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|solutionrelative:listarlivros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\emprestarlivro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|solutionrelative:emprestarlivro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\devolverlivro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|solutionrelative:devolverlivro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\cadastrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|solutionrelative:cadastrarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\cadastrarlivro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|solutionrelative:cadastrarlivro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\listarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04164B02-B36F-4B91-8025-45CF4FC5AB02}|ConsoleApp1.csproj|solutionrelative:listarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T13:04:07.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CadastrarUsuario.cs",
+              "DocumentMoniker": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\CadastrarUsuario.cs",
+              "RelativeDocumentMoniker": "CadastrarUsuario.cs",
+              "ToolTip": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\CadastrarUsuario.cs",
+              "RelativeToolTip": "CadastrarUsuario.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCAAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T13:42:48.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ListarUsuario.cs",
+              "DocumentMoniker": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\ListarUsuario.cs",
+              "RelativeDocumentMoniker": "ListarUsuario.cs",
+              "ToolTip": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\ListarUsuario.cs",
+              "RelativeToolTip": "ListarUsuario.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA7wCsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:14:12.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CadastrarLivro.cs",
+              "DocumentMoniker": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\CadastrarLivro.cs",
+              "RelativeDocumentMoniker": "CadastrarLivro.cs",
+              "ToolTip": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\CadastrarLivro.cs",
+              "RelativeToolTip": "CadastrarLivro.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwCEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T13:26:37.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListarLivros.cs",
+              "DocumentMoniker": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\ListarLivros.cs",
+              "RelativeDocumentMoniker": "ListarLivros.cs",
+              "ToolTip": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\ListarLivros.cs",
+              "RelativeToolTip": "ListarLivros.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswBIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T13:49:22.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmprestarLivro.cs",
+              "DocumentMoniker": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\EmprestarLivro.cs",
+              "RelativeDocumentMoniker": "EmprestarLivro.cs",
+              "ToolTip": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\EmprestarLivro.cs",
+              "RelativeToolTip": "EmprestarLivro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAP8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T13:56:58.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DevolverLivro.cs",
+              "DocumentMoniker": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\DevolverLivro.cs",
+              "RelativeDocumentMoniker": "DevolverLivro.cs",
+              "ToolTip": "D:\\Meus Prog no visual\\Git Segunda\\ConsoleApp1\\DevolverLivro.cs",
+              "RelativeToolTip": "DevolverLivro.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAswJwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:35:13.96Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
